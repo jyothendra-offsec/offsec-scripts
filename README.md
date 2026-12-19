@@ -121,7 +121,7 @@ python3 -m unittest discover -s tests -v
 ```
 
 The suite is hermetic — it binds local sockets and spins up an in-process HTTP
-server, so no external hosts are touched. CI runs it on Python 3.8–3.12.
+server, so no external hosts are touched. CI runs it on Python 3.10–3.13.
 
 ## Design notes
 
