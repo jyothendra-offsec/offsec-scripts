@@ -1,0 +1,14 @@
+admin
+login
+robots.txt
+.git
+backup
+config
+uploads
+api
+dashboard
+index
+.env
+server-status
+phpinfo
+test

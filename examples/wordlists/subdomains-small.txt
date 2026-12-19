@@ -1,0 +1,15 @@
+www
+mail
+ftp
+dev
+staging
+api
+admin
+test
+vpn
+portal
+git
+jenkins
+grafana
+kibana
+internal
